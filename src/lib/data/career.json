@@ -1,0 +1,48 @@
+{
+	"entries": [
+		{
+			"date": "現在",
+			"sortKey": "9999-12",
+			"kind": "education",
+			"title": "学生エンジニアとして在学中",
+			"description": "情報科学・AI・Web・電子工作を横断しながら、個人開発と研究を進めています。"
+		},
+		{
+			"date": "2026.11",
+			"sortKey": "2026-11",
+			"kind": "activity",
+			"title": "ポートフォリオサイト v3 を公開",
+			"description": "SvelteKit と Cloudflare Workers に移行し、デザインと構成を刷新しました。"
+		},
+		{
+			"date": "2026.03",
+			"sortKey": "2026-03",
+			"kind": "activity",
+			"title": "個人開発の作品をまとめて公開",
+			"description": "TaskLite / Recorder Viz / UglySlide / 年表メーカー / モールスキーボード を公開。"
+		},
+		{
+			"date": "2026",
+			"sortKey": "2026-02",
+			"kind": "award",
+			"title": "JIDF 学生文化デザイン賞 2026 応募",
+			"organization": "UglySlide",
+			"description": "「ダサさ」を生成・可視化するアプリケーションとして応募しました。"
+		},
+		{
+			"date": "2025.09",
+			"sortKey": "2025-09",
+			"kind": "award",
+			"title": "技育展 2025 オンライン予選 出場 / 技育博 2025 vol.5 出展",
+			"organization": "年表メーカー",
+			"description": "因果関係をもとに年表を生成する仕組みを発表・出展しました。"
+		},
+		{
+			"date": "2025",
+			"sortKey": "2025-01",
+			"kind": "award",
+			"title": "情報科学の達人 7th 採択",
+			"description": "情報科学分野の学習・研究プログラムに採択されました。"
+		}
+	]
+}
