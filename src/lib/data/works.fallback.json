@@ -1,0 +1,102 @@
+{
+	"works": [
+		{
+			"slug": "khw8w0vqy",
+			"title": "TaskLite",
+			"summary": "Tauri v2 + Rust + Svelte で構築した、軽量かつ高速な Windows 向けシステムモニター。htop に着想を得て、Task Manager より軽く速く動くことを目標にしています。",
+			"category": "web",
+			"tags": ["デスクトップアプリ", "システムモニター"],
+			"tech": ["Tauri v2", "Rust", "Svelte", "TypeScript"],
+			"thumbnail": {
+				"url": "https://images.microcms-assets.io/assets/89915e70df824243bed57e2228f083ea/397312624df342ebba37ebcebb9f41c9/Screenshot%202026-03-08%20214051.png?w=1200&q=80",
+				"width": 1200,
+				"height": 675
+			},
+			"body": "<p>Windows のタスクマネージャーに物足りなさを感じたことから、htop のような軽快なモニターを自分で作ることにしました。Rust 側で取得した情報を、Svelte の UI に最小限の差分だけ流しています。</p><h2>主な機能</h2><ul><li>htop ライクな高密度 UI と Dracula カラースキーム</li><li>CPU 降順のプロセス一覧、検索・フィルター、確認付きのプロセス終了</li><li>CPU / メモリの 60 秒履歴チャート</li><li>F1〜F10 のキーボードショートカットと内蔵ヘルプ</li><li>日本語 / 英語の即時切り替え（i18n）</li><li>言語・更新間隔・表示件数の設定を localStorage に保存</li></ul><h2>こだわり</h2><p>「常駐していても邪魔にならない軽さ」を最優先に、必要な情報だけを必要なタイミングで更新しています。</p>",
+			"links": [
+				{ "label": "GitHub リポジトリ", "url": "https://github.com/sho11decade/WinTaskLite" }
+			],
+			"publishedAt": "2026-03-08T00:00:00.000Z"
+		},
+		{
+			"slug": "nc3smzi66aoa",
+			"title": "モールスキーボード",
+			"summary": "モールス符号で PC・スマホの文字入力ができるデバイス。CircuitPython で USB-HID として動作します。",
+			"category": "hardware",
+			"tags": ["電子工作", "入力デバイス"],
+			"tech": ["CircuitPython", "USB-HID"],
+			"thumbnail": {
+				"url": "https://images.microcms-assets.io/assets/89915e70df824243bed57e2228f083ea/2a8f49fe0998453c93a2a3d13dea4b58/PXL_20260302_123927508.RAW-01.COVER~2.jpg?w=1200&q=80",
+				"width": 1200,
+				"height": 675
+			},
+			"body": "<p>モールス符号を覚えている人なら「カッコいい」と思える入力デバイスを作りました。短点・長点のリズムを判定して文字に変換し、USB-HID キーボードとして PC やスマホに入力します。</p><p>判定は結構シビアです。CircuitPython で実装しているので、マイコンさえあれば同じように動かせます。</p><h2>参考にしたもの</h2><ul><li><a href=\"https://qiita.com/tkarube/items/ec5674105ee7221ddc33\" rel=\"noopener noreferrer\" target=\"_blank\">Qiita: モールス信号キーボード</a></li><li><a href=\"https://note.com/jake_nagoya_mh/n/n9f1bee976a07\" rel=\"noopener noreferrer\" target=\"_blank\">Note: モールスキーの記事</a></li></ul>",
+			"links": [],
+			"publishedAt": "2026-03-02T00:00:00.000Z"
+		},
+		{
+			"slug": "yl-zaarspy",
+			"title": "ポートフォリオサイト 2026 v2",
+			"summary": "Astro と MicroCMS で作った、軽量でなめらかな前世代のポートフォリオサイト。今回の v3 の土台になっています。",
+			"category": "web",
+			"tags": ["ポートフォリオ", "Astro"],
+			"tech": ["Astro", "MicroCMS", "TypeScript"],
+			"thumbnail": {
+				"url": "https://images.microcms-assets.io/assets/89915e70df824243bed57e2228f083ea/a5de1b2c71d64d349be7fa879bcb5304/Screenshot%202026-03-01%20220802.png?w=1200&q=80",
+				"width": 1200,
+				"height": 675
+			},
+			"body": "<p>フレームワークに Astro、CMS に MicroCMS を採用し、ノンストレスで閲覧できることを目指したポートフォリオサイトです。</p><p>本サイト（v3）はこの構成とコンテンツを引き継ぎつつ、SvelteKit と Cloudflare Workers に移行しました。</p>",
+			"links": [],
+			"publishedAt": "2026-03-01T00:00:00.000Z"
+		},
+		{
+			"slug": "owclwexiolp8",
+			"title": "Recorder Viz",
+			"summary": "3D 運指ガイド・リアルタイムチューナー・メロディエディターを統合した、ブラウザで動くリコーダー練習支援アプリ。",
+			"category": "web",
+			"tags": ["音楽", "3D", "教育"],
+			"tech": ["Three.js", "Web Audio API", "TypeScript"],
+			"thumbnail": {
+				"url": "https://images.microcms-assets.io/assets/89915e70df824243bed57e2228f083ea/4b4010d189494472ad2679460431a56f/Recorder%20Viz.png?w=1200&q=80",
+				"width": 1200,
+				"height": 675
+			},
+			"body": "<p>リコーダー学習を、もっと楽しく、もっと直感的に。Recorder Viz はブラウザで動作する無料のリコーダー練習支援アプリケーションです。3D 可視化、メロディーシーケンサー、ピッチ検出機能を統合しています。</p><h2>主な機能</h2><ul><li><strong>3D 運指ガイド</strong>: 楽譜だけでは分かりにくい指の動きを、立体のリコーダーモデルで確認できます。</li><li><strong>リアルタイム・チューナー</strong>: マイクを使って、吹いている音が合っているかを判定します。</li><li><strong>メロディエディター</strong>: 自分で曲を作ったり、課題曲を入力して練習できます。</li></ul><h2>開発背景</h2><p>「指使いが覚えられない」「音が合っているか分からない」という初心者の悩みを、Three.js と Web Audio API で解決したいという思いから生まれました。インストール不要で、タブレットや PC からすぐに使い始められます。</p>",
+			"links": [{ "label": "Recorder Viz を開く", "url": "https://recorder.ricezero.fun/" }],
+			"publishedAt": "2026-03-01T00:00:00.000Z"
+		},
+		{
+			"slug": "fy1k-4dndn",
+			"title": "UglySlide",
+			"summary": "アップロードされた PPT を解析し、意図的に「ダサく独創的な」デザインのスライド資料を生成するアプリケーション。",
+			"category": "research",
+			"tags": ["生成 AI", "デザイン", "研究"],
+			"tech": ["生成 AI", "PowerPoint", "Python"],
+			"thumbnail": {
+				"url": "https://images.microcms-assets.io/assets/89915e70df824243bed57e2228f083ea/965bbd01c75544b8a7cc2c8dd905fe34/%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%82%B7%E3%83%BC%E3%83%88_PowerPoint%E8%B3%87%E6%96%99%E3%81%AE%E3%80%8C%E3%83%80%E3%82%B5%E3%81%95%E3%80%8D%E3%82%92%E7%94%9F%E6%88%90%E3%83%BB%E5%8F%AF%E8%A6%96%E5%8C%96%E3%81%99%E3%82%8B%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%80%8CUglySlide%E3%80%8D.png?w=1200&q=80",
+				"width": 1200,
+				"height": 675
+			},
+			"body": "<p>生成 AI によって「見やすくおしゃれな資料」を数十秒で作れるようになった一方で、そのような資料は「無難なデザイン」になりがちです。本プロジェクトでは、アップロードされた PPT ファイルを解析し、意図的にダサく独創的なデザインのスライド資料を生成するアプリケーションを製作しました。</p><h2>ダサさの定義</h2><ul><li>多種類のフォントの混在</li><li>不自然な改行</li><li>高すぎる彩度、原色・蛍光色の多用</li><li>グラデーションの誤用</li></ul><h2>プロジェクトの意義</h2><p>PPT という実務フォーマットを対象に、「ダサさ」を定量的・機械的に表現する試みです。同時に、「無難なデザイン」への批評でもあります。</p><p>本プロジェクトは JIDF 学生文化デザイン賞 2026 応募作品です。</p>",
+			"links": [{ "label": "UglySlide を開く", "url": "https://uglyslide.ricezero.fun/" }],
+			"publishedAt": "2026-03-01T00:00:00.000Z"
+		},
+		{
+			"slug": "5ihi0deyx",
+			"title": "年表メーカー",
+			"summary": "テキストや画像から、因果関係を考慮したグラフィカルな年表を生成する Web アプリ。歴史の流れをつかみやすくします。",
+			"category": "research",
+			"tags": ["生成 AI", "可視化", "教育"],
+			"tech": ["生成 AI", "Azure AI Vision", "Web API"],
+			"thumbnail": {
+				"url": "https://images.microcms-assets.io/assets/89915e70df824243bed57e2228f083ea/9560c915b4754dbb9b7ace74a0359022/%E6%A8%AA%E5%9E%8B.png?w=1200&q=80",
+				"width": 1200,
+				"height": 675
+			},
+			"body": "<p>テキストや画像からグラフィカルな年表を生成する Web アプリケーションです。分かりにくい歴史上の出来事の流れをつかみ、歴史の苦手を克服することを目指しています。生成 AI を適切に使用し、個人で製作しました。</p><h2>受賞・登壇</h2><ul><li>技育展 2025 オンライン予選 出場</li><li>技育博 2025 vol.5 出展</li></ul><h2>工夫</h2><ul><li>抽出した出来事を単純に時系列ソートするのではなく、因果関係をもとにソートする手法を採用</li><li>視覚的に分かりやすい年表になるようレイアウトを調整</li><li>Azure AI Vision の OCR を使い、画像からの生成に対応</li><li>バックエンドを API 化し、スマホアプリ化に対応</li></ul>",
+			"links": [{ "label": "年表メーカーを開く", "url": "https://yearchart.ricezero.fun/" }],
+			"publishedAt": "2026-02-28T00:00:00.000Z"
+		}
+	]
+}
